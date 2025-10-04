@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone 17 (demo)</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f7f7f7;color:#222}
+    header{background:#0d6efd;color:#fff;text-align:center;padding:16px}
+    .wrap{max-width:900px;margin:0 auto;padding:16px}
+    .hero{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px;text-align:center}
+    .hero .title{font-size:28px;margin:6px 0}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:#0d6efd;color:#fff;text-decoration:none;font-weight:700}
+    h2{color:#0d6efd;margin:18px 0 8px}
+    .box{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin:8px 0}
+    table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden}
+    th,td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:left}
+    th{width:180px;background:#f3f6ff}
+    .prices{display:grid;gap:12px}
+    @media(min-width:700px){.prices{grid-template-columns:repeat(3,1fr)}}
+    footer{text-align:center;color:#666;padding:20px}
+  </style>
+</head>
+<body>
+  <header>
+    <div>📱 iPhone 17 </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <div style="font-size:64px">📱</div>
+      <div class="title">Nhanh hơn • Mượt hơn • Thông minh hơn</div>
+      <p>Thiết kế tinh gọn, màn hình sáng đẹp, pin bền bỉ. (Nội dung minh hoạ)</p>
+      <a class="btn" href="#gia">Xem giá</a>
+    </section>
+
+    <!-- Tính năng -->
+    <section>
+      <h2 id="tinh-nang">Tính năng nổi bật</h2>
+      <div class="box">
+        <ul>
+          <li>Màn hình OLED 6.3" mượt 120Hz*</li>
+          <li>Chip A-series thế hệ mới, tiết kiệm pin*</li>
+          <li>Camera chụp đêm đẹp, video 4K ổn định*</li>
+          <li>USB-C, 5G, iOS mới*</li>
+        </ul>
+        <small>* Thông tin minh hoạ cho mục đích demo.</small>
+      </div>
+    </section>
+
+    <!-- Thông số -->
+    <section>
+      <h2 id="thong-so">Thông số</h2>
+      <table aria-label="Bảng thông số">
+        <tr><th>Màn hình</th><td>OLED 6.3", 120Hz</td></tr>
+        <tr><th>Chip</th><td>A-series mới (minh hoạ)</td></tr>
+        <tr><th>Bộ nhớ</th><td>128GB / 256GB / 512GB</td></tr>
+        <tr><th>Camera</th><td>Chính 48MP, góc rộng 12MP, 4K HDR</td></tr>
+      </table>
+    </section>
+
+    <!-- Giá -->
+    <section>
+      <h2 id="gia">Giá dự kiến</h2>
+      <div class="prices">
+        <div class="box"><b>128GB</b><br>22.990.000₫<br><br><a class="btn" href="#!">Chọn</a></div>
+        <div class="box"><b>256GB</b><br>25.990.000₫<br><br><a class="btn" href="#!">Chọn</a></div>
+        <div class="box"><b>512GB</b><br>30.990.000₫<br><br><a class="btn" href="#!">Chọn</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+   
+  </footer>
+</body>
+</html>
